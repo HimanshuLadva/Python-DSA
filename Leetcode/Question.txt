@@ -78,4 +78,4 @@ M - 19,82,86,2181,1171
 
 Stack > Monotonic Stack
 E - 496,1475
-M - 
+M - 739
